@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "836164420432",
+    "firebase_url": "https://blinkitclone-6c36f-default-rtdb.firebaseio.com",
+    "project_id": "blinkitclone-6c36f",
+    "storage_bucket": "blinkitclone-6c36f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:836164420432:android:e136279af652512db26255",
+        "android_client_info": {
+          "package_name": "com.adminblinkitclone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmdiffKgYAWib6xigO5KryBXczKOUimS0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:836164420432:android:fefbebc6bc6fe4feb26255",
+        "android_client_info": {
+          "package_name": "com.example.blinkitclone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmdiffKgYAWib6xigO5KryBXczKOUimS0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
